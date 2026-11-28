@@ -6,8 +6,8 @@
   ],
   "cpu": "256",
   "memory": "512",
-  "executionRoleArn": "arn:aws:LabRole::<730335366391>:role/LabRole",
-  "taskRoleArn": "arn:aws:LabRole::<730335366391>:role/LabRole",
+  "executionRoleArn": "arn:aws:iam::730335366391:role/LabRole",
+  "taskRoleArn": "arn:aws:iam::730335366391:role/LabRole",
   "containerDefinitions": [
     {
       "name": "backend",
@@ -41,7 +41,7 @@
         "logDriver": "awslogs",
         "options": {
           "awslogs-group": "/ecs/eventhub-backend",
-          "awslogs-us-east-1": "us-east-1",
+          "awslogs-region": "us-east-1",
           "awslogs-stream-prefix": "ecs",
           "awslogs-create-group": "true"
         }

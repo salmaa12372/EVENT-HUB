@@ -85,4 +85,3 @@ Staff test: log in as admin, then `POST /api/tickets/validate` with `{"ticketCod
 =======
 # EVENT-HUB
 Event management and ticket reservation platform containerized with Docker and deployed on AWS ECS/Fargate.
-
