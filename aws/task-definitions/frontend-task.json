@@ -1,0 +1,43 @@
+{
+  "family": "eventhub-frontend",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": [
+    "FARGATE"
+  ],
+  "cpu": "256",
+  "memory": "512",
+  "executionRoleArn": "arn:aws:iam::<730335366391>:role/LabRole",
+  "taskRoleArn": "arn:aws:iam::<730335366391>:role/LabRole",
+  "containerDefinitions": [
+    {
+      "name": "frontend",
+      "image": "<730335366391>.dkr.ecr.us-east-1.amazonaws.com/eventhub-frontend:1.0",
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 8080,
+          "protocol": "tcp"
+        }
+      ],
+      "environment": [
+        {
+          "name": "BACKEND_HOST",
+          "value": "127.0.0.1"
+        },
+        {
+          "name": "BACKEND_PORT",
+          "value": "5000"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/eventhub-frontend",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream-prefix": "ecs",
+          "awslogs-create-group": "true"
+        }
+      }
+    }
+  ]
+}
