@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎟️ EventHub – Event management & free ticket reservation
 
 Containerized micro-services app: **React (Nginx) + Node.js/Express API + MongoDB**, local with Docker Compose, cloud with AWS ECS Fargate.
@@ -82,3 +83,7 @@ Staff test: log in as admin, then `POST /api/tickets/validate` with `{"ticketCod
 - Security: helmet, rate limiting on auth, strong password rule, JWT secret check at startup, no secrets in the repo (`.env` generated), organizer approval, last-admin protection.
 - Known limitations (to mention in the report): JWT kept in localStorage; no MongoDB transactions (standalone Mongo has no replica set), so multi-step operations are ordered but not atomic.
 - `bcryptjs` (pure JS) is used instead of `bcrypt` to avoid native build issues on Alpine.
+=======
+# EVENT-HUB
+Event management and ticket reservation platform containerized with Docker and deployed on AWS ECS/Fargate.
+>>>>>>> bea4e5319ca448f0e2d24026f8d6efaf598f0faa
